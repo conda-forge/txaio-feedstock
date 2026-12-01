@@ -1,16 +1,14 @@
 schema_version: 1
 
 context:
-  name: txaio
   version: "26.11.1"
-  python_min: "3.11"
 
 package:
-  name: ${{ name|lower }}
+  name: txaio
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
+  url: https://pypi.org/packages/source/t/txaio/txaio-${{ version }}.tar.gz
   sha256: 036e11153f7cf73351ad4d001dbda3b139941cac0708a39b8fb663482383d3d9
 
 build:
@@ -34,7 +32,9 @@ tests:
       imports:
         - txaio
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   license: MIT
