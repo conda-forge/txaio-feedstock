@@ -1,7 +1,8 @@
 schema_version: 1
 
 context:
-  version: "26.11.1"
+  version: "26.12.1"
+  python_min: "3.12"
 
 package:
   name: txaio
@@ -9,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/txaio/txaio-${{ version }}.tar.gz
-  sha256: 036e11153f7cf73351ad4d001dbda3b139941cac0708a39b8fb663482383d3d9
+  sha256: 00b0da63035300c8b678b68aee4a8eaa6532e14c9452936967169bb22a691ab1
 
 build:
   number: 0
